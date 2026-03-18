@@ -1,0 +1,5 @@
+setuptools==69.5.1
+pyrtlsdr==0.2.91
+numpy
+matplotlib
+scipy
